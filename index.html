@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Boutique — Sistema de ventas</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23059669'/><text x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>B</text></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+</head>
+<body>
+  <div id="app"></div>
+  <div id="modal-root"></div>
+  <div id="confirm-root"></div>
+  <div class="toast-wrap" id="toast-root"></div>
+
+  <!-- Núcleo -->
+  <script src="js/core/utils.js"></script>
+  <script src="js/core/icons.js"></script>
+  <script src="js/core/constants.js"></script>
+
+  <!-- Datos de ejemplo -->
+  <script src="js/data/seed.js"></script>
+
+  <!-- Servicios (lógica de negocio y acceso a datos) -->
+  <script src="js/services/store.js"></script>
+  <script src="js/services/auth.service.js"></script>
+  <script src="js/services/actividad.service.js"></script>
+  <script src="js/services/config.service.js"></script>
+  <script src="js/services/productos.service.js"></script>
+  <script src="js/services/clientes.service.js"></script>
+  <script src="js/services/usuarios.service.js"></script>
+  <script src="js/services/cashea.service.js"></script>
+  <script src="js/services/ventas.service.js"></script>
+  <script src="js/services/reportes.service.js"></script>
+  <script src="js/services/pdf.service.js"></script>
+
+  <!-- Componentes de interfaz -->
+  <script src="js/components/toast.js"></script>
+  <script src="js/components/modal.js"></script>
+  <script src="js/components/ui.js"></script>
+  <script src="js/components/layout.js"></script>
+  <script src="js/components/cliente-form.js"></script>
+  <script src="js/components/variante-picker.js"></script>
+  <script src="js/components/venta-detalle.js"></script>
+  <script src="js/components/tasa-modal.js"></script>
+  <script src="js/components/cliente-picker.js"></script>
+  <script src="js/components/pago-modal.js"></script>
+
+  <!-- Páginas -->
+  <script src="js/core/router.js"></script>
+  <script src="js/pages/login.js"></script>
+  <script src="js/pages/dashboard.js"></script>
+  <script src="js/pages/inventario.js"></script>
+  <script src="js/pages/facturacion.js"></script>
+  <script src="js/pages/ventas.js"></script>
+  <script src="js/pages/clientes.js"></script>
+  <script src="js/pages/reportes.js"></script>
+  <script src="js/pages/usuarios.js"></script>
+  <script src="js/pages/config.js"></script>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
